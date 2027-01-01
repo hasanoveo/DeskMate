@@ -1,0 +1,24 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "NSAppleEventsUsageDescription" : {
+      "comment" : "macOS asks once: may DeskMate's helper (deskmate-mcp) send requests from apps such as Claude to DeskMate (plan 025).",
+      "extractionState" : "manual",
+      "localizations" : {
+        "az" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DeskMate-in köməkçisi qoşduğunuz tətbiqlərin (məsələn, Claude) sorğularını DeskMate-ə ötürür."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "DeskMate's helper passes requests from apps you connect, such as Claude, to DeskMate."
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

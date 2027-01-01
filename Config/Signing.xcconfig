@@ -1,0 +1,20 @@
+// Code signing for Debug and Release builds of the app, its helper and its widgets.
+//
+// Default: ad hoc signing, so the project builds on any Mac with no certificate.
+// With ad hoc signing every build has a different signature, and macOS asks again
+// for permission to read the app's Keychain items after each rebuild. The widgets
+// also need a certificate: without one there is no shared app group, so they cannot
+// see the app's tasks and notes (plan 032).
+//
+// To sign with your own certificate, create Config/Signing.local.xcconfig
+// (git-ignored, never committed) with these two lines:
+//
+//     CODE_SIGN_IDENTITY = Apple Development
+//     DEVELOPMENT_TEAM = <your team ID>
+//
+// The team ID is the "OU" field of the certificate's subject.
+
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+
+#include? "Signing.local.xcconfig"

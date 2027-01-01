@@ -1,0 +1,19 @@
+// The app's version, in one place (D-190, plan 026).
+//
+// MARKETING_VERSION is SemVer: MAJOR.MINOR.PATCH.
+// - MINOR goes up when a plan that changes the app is closed.
+// - PATCH goes up for a fix made outside a plan.
+// Change it only here. Do not set it in project.pbxproj.
+//
+// The build number (CFBundleVersion) is not set here and must not be: the
+// "Set Build Number" phase writes DESKMATE_BUILD_BASE + the git commit count
+// (the base alone without git), and Config/Info.plist takes it from there.
+// CURRENT_PROJECT_VERSION stays unset, because Xcode would write it over that
+// value.
+//
+// DESKMATE_BUILD_BASE is the number of builds counted before the history this
+// repository starts with, so the build number never goes back. It is set once
+// and not changed afterwards.
+
+MARKETING_VERSION = 0.8.0
+DESKMATE_BUILD_BASE = 441
