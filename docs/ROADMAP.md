@@ -260,6 +260,16 @@ Request (2026-12-03): every change should be traceable to its version, with prop
 - [x] The build number comes from the git commit count (a preprocessed Info.plist) — D-190
 - [x] Rules for the agent (CLAUDE.md §10), `docs/CHANGELOG.md`, `**Version:**` in the plan template
 
+## Open-source preparation (2027-01-01)
+
+**Plan 034 — Open-source preparation** — **done**
+([archive](archive/2027-01-01-plan-034-open-source-preparation.md)); the version did not change
+
+- [x] All documents in English; the working notes of earlier plans are not part of the repository ("Plan index")
+- [x] MIT license
+- [x] The public repository starts with a single commit, tagged `v0.8.0`; the build number continues through a
+  base (D-190)
+
 ## Phase 2 — AI agent
 
 Split into four plans in the discussion of Plan 008 (D-073); in the discussion of Plan 009 the Claude provider moved
