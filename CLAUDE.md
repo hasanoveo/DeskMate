@@ -63,6 +63,8 @@ and giving the user a short status: what is done, what is left, what the next st
 - The commit author is the same on every computer: `Emil Hasanov <45140837+hasanoveo@users.noreply.github.com>`
   (GitHub noreply, so no real address is shown). It is set with the repository's local `git config user.name` /
   `user.email`, checked before every commit and push, and fixed first if it does not match.
+- Commit messages, tag messages and pull request descriptions carry no attribution line for an AI assistant
+  (no `Co-Authored-By:` trailer, no "Generated with" footer): the commit author above is the only author.
 
 ## 6. Security and privacy
 
